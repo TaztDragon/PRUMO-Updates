@@ -1,13 +1,13 @@
 {
   "version": "1.5.0",
-  "build": 109,
-  "apk_url": "https://github.com/TaztDragon/PRUMO-Updates/releases/download/v1.5.0-build109/PRUMO_v1.5.0_build109.apk",
-  "apk_sha256": "12f6650f3344257ac8804fc7ec5b617e4bbdad939a22344e3c919517ce437553",
-  "sha256": "12f6650f3344257ac8804fc7ec5b617e4bbdad939a22344e3c919517ce437553",
-  "windows_url": "https://github.com/TaztDragon/PRUMO-Updates/releases/download/v1.5.0-build109/PRUMO_Setup_v1.5.0_build109.exe",
-  "installer_url": "https://github.com/TaztDragon/PRUMO-Updates/releases/download/v1.5.0-build109/PRUMO_Setup_v1.5.0_build109.exe",
-  "windows_sha256": "2683832f0a3d9dcf5b7df92c3fc1781fb4ba8da10670d5e9ce81ca0c3524335b",
-  "notes": "PRUMO 1.5.0 - Correcoes e melhorias.",
+  "build": 110,
+  "apk_url": "https://github.com/TaztDragon/PRUMO-Updates/releases/download/v1.5.0-build110/PRUMO_v1.5.0_build110.apk",
+  "apk_sha256": "d65b72a7a92632893291beb815e747097457b35909701ea7d3e3cfb91a15dd55",
+  "sha256": "d65b72a7a92632893291beb815e747097457b35909701ea7d3e3cfb91a15dd55",
+  "windows_url": "https://github.com/TaztDragon/PRUMO-Updates/releases/download/v1.5.0-build110/PRUMO_Setup_v1.5.0_build110.exe",
+  "installer_url": "https://github.com/TaztDragon/PRUMO-Updates/releases/download/v1.5.0-build110/PRUMO_Setup_v1.5.0_build110.exe",
+  "windows_sha256": "dcddd3160c95ecb816cf53d687fb9a721a90535856348da64a461d9f49c251dc",
+  "notes": "PRUMO 1.5.0 - Visual mais legivel, logo no tema escuro, margens no celular, foco de teclado e gravacoes mais seguras.",
   "mandatory": false,
-  "published_at": "2026-11-06T18:57:40-03:00"
+  "published_at": "2026-12-24T21:42:09-03:00"
 }
